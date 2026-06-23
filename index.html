@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cron Explainer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+  
+  <script src="./src/app.js" type="module"></script>
+</head>
+<body>
+
+  <div class="container">
+
+    <div class="header">
+      <h1>// cron explainer</h1>
+      <p>escribí una expresión cron y te la traduzco a humano.</p>
+    </div>
+
+    <div class="divider"></div>
+
+    <input
+      id="cron-input"
+      type="text"
+      spellcheck="false"
+      autocomplete="off"
+      placeholder="* * * * *"
+      value="*/15 9-17 * * 1-5"
+    />
+    <p class="hint">minuto · hora · día del mes · mes · día de semana</p>
+
+    
+    <div class="error-area" id="error-area"></div>
+
+    
+    <div class="results-area" id="results-area">
+
+      <div class="result-block">
+        <p class="result-label">SIGNIFICADO</p>
+        <p class="description" id="description-output"></p>
+      </div>
+
+      <div class="result-block">
+        <p class="result-label">PRÓXIMAS EJECUCIONES <span class="tz-note">— en tu zona horaria local</span></p>
+        <ul class="runs-list" id="runs-list"></ul>
+      </div>
+
+    </div>
+
+  </div>
+
+</body>
+</html>
